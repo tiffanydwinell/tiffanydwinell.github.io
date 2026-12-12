@@ -25,8 +25,8 @@ In this project, I identified a significant ocean warming trend (+0.049°C/year)
 
 **[Notebook](https://colab.research.google.com/drive/1W8xehiSRHrlF6nvNKGjg3Aytl6Ex2pMR?usp=sharing)**
 
-<img src="images/buoy_clusters.svg?raw=true"/>
-<img src="images/linreg_1.svg?raw=true"/>
+<img src="https://raw.githubusercontent.com/tiffanydwinell/noaa-buoy-temperature-trends/main/figures/avg_yearly_water_temps.svg" width="400">
+<img src="https://raw.githubusercontent.com/tiffanydwinell/noaa-buoy-temperature-trends/main/figures/changing_buoy_network.svg" width="800">
 
 ### [SCCOOS Pier Pressure Time Series Analysis (2021)](https://colab.research.google.com/drive/1IOU2oAcNATKU3J9i5EVK3XYG6jAwpJIL?usp=sharing)
 
