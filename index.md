@@ -3,18 +3,27 @@
 ---
 
 ## Projects
+
+### [Personalized Recipe Rating Prediction Using Bayesian Regression](https://github.com/tiffanydwinell/personalized-recipe-rating-prediction/tree/main)
+
+I developed a Bayesian linear regression model using feature engineering, NLP, and hyperparameter tuning to predict users' future recipe ratings on a scale from 1-5. Using a chronological train/validation/test split, the model outperformed both baselines. I also identified shifts in user engagement and rating distributions that may have limited the model's generalizability to the later test period.
+
+**[Notebook](https://colab.research.google.com/drive/1ig3gM0RekP8EBd7eQkxcW96VFz-gadst?usp=sharing)**
+
 ### [Spectral Analysis of Ocean Currents and Water Temperature at Arroyo Quemada Reef](https://github.com/tiffanydwinell/arroyo-quemada-time-series)
 
 I hypothesized an inverse relationship between current speed and water temperature over periods of 2-8 days, as slower currents could allow water to accumulate heat around the reef. The results partially supported my hypothesis: there was statistically significant coherence within this band, but the observed phase difference was -90°, indicating temperature lagged current speed by approximately 1.01-1.67 days. This suggests more complex mechanisms may be involved, such as cross-shore transport of water masses with different temperatures.
 
-[Click for notebook](https://colab.research.google.com/drive/1byzj6OoLtUqMGQyDeg-iDXHsl5tQh5-t?usp=sharing)
+**[Notebook](https://colab.research.google.com/drive/1byzj6OoLtUqMGQyDeg-iDXHsl5tQh5-t?usp=sharing)**
 
 <img src="https://raw.githubusercontent.com/tiffanydwinell/arroyo-quemada-time-series/main/figures/speed_temp_coh_phase_full.svg" width="700">
 <img src="https://raw.githubusercontent.com/tiffanydwinell/arroyo-quemada-time-series/main/figures/speed_temp_coh_phase_peaks.svg" width="700">
 
-### [NOAA Buoys Temperature Trend Project (1999-2025)](https://colab.research.google.com/drive/1W8xehiSRHrlF6nvNKGjg3Aytl6Ex2pMR?usp=sharing)
+### [NOAA Buoys Temperature Trend Project (1999-2025)](https://github.com/tiffanydwinell/noaa-buoy-temperature-trends)
 
 In this project, I identified a significant ocean warming trend (+0.049°C/year) after using regression to control for geographical and seasonal variation. However, the geographic distribution of buoys was an important confounding factor, where buoys shifted toward warmer locations over time. When restricting the analysis to buoys observed consistently over time, the estimated warming trend decreased by 38%.
+
+**[Notebook](https://colab.research.google.com/drive/1W8xehiSRHrlF6nvNKGjg3Aytl6Ex2pMR?usp=sharing)**
 
 <img src="images/buoy_clusters.svg?raw=true"/>
 <img src="images/linreg_1.svg?raw=true"/>
@@ -25,8 +34,12 @@ In this mini-project, I used least-squares fitting and Fourier analysis to model
 
 <img src="images/spectrum.svg?raw=true"/>
 
----
+## Peer-Reviewed Publications
+*Published as Tiffany Schell*
 
+Waller, R., Corbett, N., Raine, A., Wagner, N. J., Broussard, A., Edmonds, D., Reardon, S., Jones, C., Itkin-Ofer, M., Schell, T., & Neumann, C. S. (2021). Reduced sensitivity to affiliation and psychopathic traits. *Personality Disorders: Theory, Research, and Treatment*, 12(5), 437–447. https://doi.org/10.1037/per0000423
+
+Wasil, A.R., Gillespie, S., Schell, T., Lorenzo-Luaces, L., & DeRubeis, R. (2021). Estimating the real-world usage of mobile apps for mental health: Development and application of two novel metrics. *World Psychiatry*, 20(1), 137–138. https://doi.org/10.1002/wps.20827
 
 
 
