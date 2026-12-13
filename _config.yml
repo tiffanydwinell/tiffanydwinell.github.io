@@ -2,8 +2,8 @@ title: Tiffany Dwinell # your name (or website title) here
 logo: "/images/IMG_0142.JPG?raw=true" # your photo (or logo) here
 description: > # your text below (remove <br> elements if you don't need line breaks)
   Hi! I'm Tiffany, a data science master's student at UCSD with skills in machine learning, feature engineering, and time-series analysis. My experience includes developing an AI-powered survey analytics platform and automating business processes with Python.
-  
-  I'm especially interested in solving complex challenges and contributing to work that promotes environmental sustainability and people's well-being.
+  <br><br>
+  I'm especially interested in solving complex challenges and contributing to work that improves students' educational outcomes, advances environmental sustainability, and promotes people's well-being.
   <br><br>
   <a href="https://www.linkedin.com/in/tiffanydwinell/">View My LinkedIn Profile</a> 
   
