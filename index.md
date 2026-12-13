@@ -12,6 +12,7 @@ I developed a Bayesian linear regression model using feature engineering, NLP, a
 <img src="https://raw.githubusercontent.com/tiffanydwinell/personalized-recipe-rating-prediction/main/figures/cold_start_by_year.svg" width="800">
 <img src="https://raw.githubusercontent.com/tiffanydwinell/personalized-recipe-rating-prediction/main/figures/rating_by_user_status.svg" width="800">
 
+---
 
 ### [Spectral Analysis of Ocean Currents and Water Temperature at Arroyo Quemada Reef](https://github.com/tiffanydwinell/arroyo-quemada-time-series)
 
@@ -20,6 +21,8 @@ I hypothesized an inverse relationship between current speed and water temperatu
 <img src="https://raw.githubusercontent.com/tiffanydwinell/arroyo-quemada-time-series/main/figures/speed_temp_coh_phase_full.svg" width="700">
 <img src="https://raw.githubusercontent.com/tiffanydwinell/arroyo-quemada-time-series/main/figures/speed_temp_coh_phase_peaks.svg" width="700">
 
+---
+
 ### [NOAA Buoys Temperature Trend Project (1999-2025)](https://github.com/tiffanydwinell/noaa-buoy-temperature-trends)
 
 In this project, I identified a significant ocean warming trend (+0.049°C/year) after using regression to control for geographical and seasonal variation. However, the geographic distribution of buoys was an important confounding factor, where buoys shifted toward warmer locations over time. When restricting the analysis to buoys observed consistently over time, the estimated warming trend decreased by 38%.
@@ -27,11 +30,15 @@ In this project, I identified a significant ocean warming trend (+0.049°C/year)
 <img src="https://raw.githubusercontent.com/tiffanydwinell/noaa-buoy-temperature-trends/main/figures/avg_yearly_water_temps.svg" width="400">
 <img src="https://raw.githubusercontent.com/tiffanydwinell/noaa-buoy-temperature-trends/main/figures/changing_buoy_network.svg" width="800">
 
+---
+
 ### [SCCOOS Pier Pressure Time Series Analysis (2021)](https://colab.research.google.com/drive/1IOU2oAcNATKU3J9i5EVK3XYG6jAwpJIL?usp=sharing)
 
 In this mini-project, I used least-squares fitting and Fourier analysis to model automated pressure data from the Scripps Pier in 2021. To apply Fourier analysis effectively, I selected a time period within 2021 with fewer anomalous measurement increments and linearly interpolated missing values. As a result, I identified three major tidal constituents in the data, which were confirmed by plotting the spectrum as well.
 
 <img src="images/spectrum.svg?raw=true"/>
+
+---
 
 ## Peer-Reviewed Publications
 *Published as Tiffany Schell*
