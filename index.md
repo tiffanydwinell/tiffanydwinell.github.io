@@ -14,21 +14,21 @@ I developed a Bayesian linear regression model using feature engineering, NLP, a
 
 ---
 
+### [NOAA Buoys Temperature Trend Project (1999-2025)](https://github.com/tiffanydwinell/noaa-buoy-temperature-trends)
+
+In this project, I analyzed sea surface temperature trends and identified a shift in buoy coverage toward warmer locations over time. After controlling for geographic sampling differences and seasonality, the estimated warming rate decreased by 38% (from 0.062°C/year to 0.038°C/year). Additionally, the Caribbean and tropical western Atlantic exhibited a higher warmer rate than California coastal waters, as evidenced by nonoverlapping 95% confidence intervals.
+
+<img src="https://raw.githubusercontent.com/tiffanydwinell/noaa-buoy-temperature-trends/main/figures/changing_buoy_network.svg" width="800">
+<img src="https://raw.githubusercontent.com/tiffanydwinell/noaa-buoy-temperature-trends/main/figures/cluster_trends_map.svg" width="500">
+
+---
+
 ### [Spectral Analysis of Ocean Currents and Water Temperature at Arroyo Quemada Reef](https://github.com/tiffanydwinell/arroyo-quemada-time-series)
 
 I hypothesized an inverse relationship between current speed and water temperature over periods of 2-8 days, as slower currents could allow water to accumulate heat around the reef. The results partially supported my hypothesis: there was statistically significant coherence within this band, but the observed phase difference was -90°, indicating temperature lagged current speed by approximately 1.01-1.67 days. This suggests more complex mechanisms may be involved, such as cross-shore transport of water masses with different temperatures.
 
 <img src="https://raw.githubusercontent.com/tiffanydwinell/arroyo-quemada-time-series/main/figures/speed_temp_coh_phase_full.svg" width="700">
 <img src="https://raw.githubusercontent.com/tiffanydwinell/arroyo-quemada-time-series/main/figures/speed_temp_coh_phase_peaks.svg" width="700">
-
----
-
-### [NOAA Buoys Temperature Trend Project (1999-2025)](https://github.com/tiffanydwinell/noaa-buoy-temperature-trends)
-
-In this project, I identified a significant ocean warming trend (+0.049°C/year) after using regression to control for geographical and seasonal variation. However, the geographic distribution of buoys was an important confounding factor, where buoys shifted toward warmer locations over time. When restricting the analysis to buoys observed consistently over time, the estimated warming trend decreased by 38%.
-
-<img src="https://raw.githubusercontent.com/tiffanydwinell/noaa-buoy-temperature-trends/main/figures/avg_yearly_water_temps.svg" width="400">
-<img src="https://raw.githubusercontent.com/tiffanydwinell/noaa-buoy-temperature-trends/main/figures/changing_buoy_network.svg" width="800">
 
 ---
 
